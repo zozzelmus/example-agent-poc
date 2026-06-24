@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtualenv
+.venv/
+
+# ADK dev-UI session store
+**/.adk/
+
+# Secrets — do not commit
+**/.env
+
+# Regenerable eval output
+**/eval/last_run.json
+**/eval/full_run.log
+comparison/last_compare.json
+comparison/compare.log

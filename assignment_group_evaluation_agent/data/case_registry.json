@@ -1,0 +1,35 @@
+{
+  "description": "Mock registry of existing/prior conduct cases. The lookup_open_cases tool matches incoming parties (by name and address) against these to surface duplicates and related history.",
+  "cases": [
+    {
+      "case_id": "CASE-0931",
+      "status": "Closed",
+      "opened": "2025-11-04",
+      "group": "Employee Relations",
+      "parties": [
+        {"name": "Derek Voss", "address": "1190 Sandpiper Rd, Lot 14, Mesa, AZ 85201"}
+      ],
+      "summary": "Prior verbal-conduct coaching note for warehouse associate after a shift-floor argument."
+    },
+    {
+      "case_id": "CASE-0977",
+      "status": "Open",
+      "opened": "2026-04-19",
+      "group": "Ethics & Compliance",
+      "parties": [
+        {"name": "Cedar Ridge Supply", "address": "37 Larkfield Way, Hartford, CT 06105"}
+      ],
+      "summary": "Vendor flagged in an unrelated duplicate-billing review; still under monitoring."
+    },
+    {
+      "case_id": "CASE-0890",
+      "status": "Closed",
+      "opened": "2025-09-12",
+      "group": "Harassment & Discrimination",
+      "parties": [
+        {"name": "Marcus Field", "address": "418 Birchwood Ln, Apt 3, Dayton, OH 45402"}
+      ],
+      "summary": "Earlier informal complaint about dismissive comments; closed with no finding."
+    }
+  ]
+}

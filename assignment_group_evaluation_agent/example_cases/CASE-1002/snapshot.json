@@ -1,0 +1,28 @@
+{
+  "case_id": "CASE-1002",
+  "intake_date": "2026-06-01",
+  "intake_channel": "Manager Referral",
+  "case_summary": "Two warehouse employees had an escalating verbal dispute that ended with one allegedly saying he would 'wait in the parking lot' for the other and gesturing as if holding a weapon. There is also an underlying complaint that the same employee has used a slur. Manager removed both from the floor pending review.",
+  "involved_parties": [
+    {
+      "role": "Subject",
+      "name": "Derek Voss",
+      "title": "Warehouse Associate II",
+      "address": "1190 Sandpiper Rd, Lot 14, Mesa, AZ 85201"
+    },
+    {
+      "role": "Affected Party",
+      "name": "Tomas Beltran",
+      "title": "Warehouse Associate I",
+      "address": "655 W Coronado Ave, Mesa, AZ 85210"
+    },
+    {
+      "role": "Reporter",
+      "name": "Sandra Kee",
+      "title": "Shift Manager",
+      "address": "2204 Encanto Blvd, Mesa, AZ 85204"
+    }
+  ],
+  "intake_statement": "Derek and Tomas were arguing about a pallet count. It got loud fast. Derek told Tomas he'd 'be waiting in the parking lot' and made a gun shape with his hand. Tomas backed off and looked scared. I pulled them both off the floor. I've also heard Derek use a slur toward Tomas before but never reported it.",
+  "attachments": ["notes/note-1002-01.txt"]
+}

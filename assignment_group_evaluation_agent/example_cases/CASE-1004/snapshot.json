@@ -1,0 +1,22 @@
+{
+  "case_id": "CASE-1004",
+  "intake_date": "2026-06-02",
+  "intake_channel": "HR Portal (self-report)",
+  "case_summary": "Two peers on the marketing team have an ongoing personality conflict. Complaint is about a manager who they say plays favorites in PTO approvals and gives vague, shifting feedback. No allegation of protected-class treatment, threats, or policy violation — primarily an interpersonal and management-style dispute.",
+  "involved_parties": [
+    {
+      "role": "Subject",
+      "name": "Alan Pruitt",
+      "title": "Marketing Manager",
+      "address": "88 Glenmoor Dr, Portland, OR 97214"
+    },
+    {
+      "role": "Reporter / Affected Party",
+      "name": "Bethany Cole",
+      "title": "Marketing Specialist",
+      "address": "1442 SE Tamarack St, Portland, OR 97202"
+    }
+  ],
+  "intake_statement": "I don't feel like Alan is fair. He approves PTO for some people same-day and sits on mine for weeks. His feedback in 1:1s keeps changing so I never know if I'm doing well. It's not about anything illegal, I just think the team is being managed badly and morale is low.",
+  "attachments": ["notes/note-1004-01.txt"]
+}

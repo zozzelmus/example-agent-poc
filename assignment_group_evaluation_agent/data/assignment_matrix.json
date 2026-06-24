@@ -1,0 +1,61 @@
+{
+  "version": "2026-06-03",
+  "description": "Source-of-truth catalog of conduct/HR assignment groups. Edit here; the agent reads this at runtime via the retrieve_assignment_matrix tool.",
+  "groups": [
+    {
+      "id": "ER",
+      "name": "Employee Relations",
+      "summary": "General workplace conflict, interpersonal disputes, performance-management disputes, policy violations, attendance/insubordination, manager-employee friction.",
+      "signals": ["favoritism", "morale", "personality conflict", "management style", "PTO", "feedback", "attendance", "insubordination"]
+    },
+    {
+      "id": "WIU",
+      "name": "Workplace Investigations Unit",
+      "summary": "Formal investigations where the misconduct does NOT have a clear domain owner elsewhere in this matrix, or retaliation claims. Owns the investigative process (evidence, interviews) for cross-cutting or ambiguous serious misconduct. If the misconduct clearly belongs to another group (e.g. fraud -> Ethics & Compliance), that group owns the case and WIU only assists.",
+      "signals": ["retaliation", "cross-cutting investigation", "ambiguous misconduct", "interviews", "no clear domain owner"]
+    },
+    {
+      "id": "HND",
+      "name": "Harassment & Discrimination",
+      "summary": "Allegations involving protected characteristics: sexual harassment, discrimination, hostile work environment, EEO-related complaints.",
+      "signals": ["harassment", "discrimination", "protected characteristic", "age", "race", "national origin", "sex", "religion", "disability", "slur", "hostile work environment", "EEO"]
+    },
+    {
+      "id": "WSV",
+      "name": "Workplace Safety & Violence",
+      "summary": "Threats, physical altercations, weapons, intimidation, domestic issues spilling into work, safety endangerment.",
+      "signals": ["threat", "weapon", "violence", "altercation", "intimidation", "physical", "safety", "harm"]
+    },
+    {
+      "id": "ENC",
+      "name": "Ethics & Compliance",
+      "summary": "Fraud, bribery, theft, regulatory/legal violations, code-of-conduct breaches, whistleblower reports, financial impropriety.",
+      "signals": ["fraud", "bribery", "theft", "conflict of interest", "kickback", "invoice", "expense", "financial", "whistleblower", "regulatory", "compliance"]
+    },
+    {
+      "id": "SFD",
+      "name": "Substance & Fitness for Duty",
+      "summary": "Drug/alcohol use, impairment on the job, fitness-for-duty concerns, related policy violations.",
+      "signals": ["alcohol", "drug", "impairment", "intoxicated", "fitness for duty", "under the influence"]
+    },
+    {
+      "id": "DPC",
+      "name": "Data & Privacy Conduct",
+      "summary": "Misuse of confidential data, privacy breaches, unauthorized access, IP/data exfiltration with a conduct element.",
+      "signals": ["data breach", "privacy", "unauthorized access", "exfiltration", "confidential", "IP theft", "credentials"]
+    },
+    {
+      "id": "LEC",
+      "name": "Leadership & Executive Conduct",
+      "summary": "Cases where the subject is a senior leader/executive, or that carry heightened reputational/board sensitivity, requiring escalated handling.",
+      "signals": ["executive", "SVP", "VP", "C-suite", "board", "senior leader", "reputational", "officer"]
+    }
+  ],
+  "routing_rules": [
+    "Choose the group that owns the PRIMARY issue; note secondary facets.",
+    "Anything involving protected characteristics routes to Harassment & Discrimination even if it also looks like general ER conflict.",
+    "Any credible threat of harm routes to Workplace Safety & Violence first, regardless of other facets.",
+    "Financial impropriety, fraud, theft, or conflicts of interest route to Ethics & Compliance even when a formal investigation (evidence, interviews) is required — Workplace Investigations Unit assists but does not own the case. Use Workplace Investigations Unit as the primary owner ONLY when no other group clearly owns the misconduct, or for retaliation claims.",
+    "If the subject is a senior leader/executive, route to Leadership & Executive Conduct and note the underlying issue type."
+  ]
+}

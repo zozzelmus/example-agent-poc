@@ -1,0 +1,28 @@
+{
+  "case_id": "CASE-1003",
+  "intake_date": "2026-05-30",
+  "intake_channel": "Internal Audit Referral",
+  "case_summary": "Audit flagged a procurement specialist who approved three invoices to a vendor that shares a home address with the specialist. Total ~$84,000 over two quarters. Possible undisclosed conflict of interest and falsified approvals.",
+  "involved_parties": [
+    {
+      "role": "Subject",
+      "name": "Gwen Albright",
+      "title": "Procurement Specialist",
+      "address": "37 Larkfield Way, Hartford, CT 06105"
+    },
+    {
+      "role": "Related Vendor Contact",
+      "name": "Cedar Ridge Supply (D. Albright)",
+      "title": "Vendor / Owner",
+      "address": "37 Larkfield Way, Hartford, CT 06105"
+    },
+    {
+      "role": "Reporter",
+      "name": "Internal Audit",
+      "title": "Audit Function",
+      "address": "Corporate HQ, 500 Asylum Ave, Hartford, CT 06103"
+    }
+  ],
+  "intake_statement": "During quarterly vendor review we found three approvals from G. Albright to Cedar Ridge Supply. The vendor's registered address matches the employee's home address. No conflict-of-interest disclosure is on file. Two of the three invoices appear to have approval timestamps outside her normal access window.",
+  "attachments": ["notes/note-1003-01.txt", "notes/note-1003-02.txt"]
+}

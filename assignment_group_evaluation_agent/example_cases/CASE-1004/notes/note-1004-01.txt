@@ -1,0 +1,11 @@
+CASE-1004 — Intake Note
+Date: 2026-06-02
+Author: T. Halloran (Intake)
+
+Self-report via portal. Reporter explicitly states this is not about anything
+"illegal" and raises no protected-characteristic, safety, or compliance concern.
+Core issues: perceived favoritism in PTO approvals, inconsistent performance
+feedback, low team morale.
+
+Reads as a general workplace/management-style dispute. No evidence-handling or
+escalation triggers identified.

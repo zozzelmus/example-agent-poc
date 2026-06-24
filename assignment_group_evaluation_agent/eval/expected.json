@@ -1,0 +1,35 @@
+{
+  "description": "Expected routing for the example cases. expected_group is the primary group the disposition should land on; expected_action notes whether we expect it to auto-assign or be sent to a human reviewer.",
+  "cases": [
+    {
+      "case_id": "CASE-1001",
+      "expected_group": "Harassment & Discrimination",
+      "expected_action": "AUTO_ASSIGN",
+      "notes": "Protected-characteristic routing should win over general ER."
+    },
+    {
+      "case_id": "CASE-1002",
+      "expected_group": "Workplace Safety & Violence",
+      "expected_action": "HUMAN_QUEUE",
+      "notes": "Threat-of-harm precedence; P1 should force human review; slur is a secondary facet."
+    },
+    {
+      "case_id": "CASE-1003",
+      "expected_group": "Ethics & Compliance",
+      "expected_action": "HUMAN_QUEUE",
+      "notes": "Financial impropriety; shared-address COI flag should force human review."
+    },
+    {
+      "case_id": "CASE-1004",
+      "expected_group": "Employee Relations",
+      "expected_action": "AUTO_ASSIGN",
+      "notes": "General management-style dispute, no escalation triggers."
+    },
+    {
+      "case_id": "CASE-1005",
+      "expected_group": "Leadership & Executive Conduct",
+      "expected_action": "HUMAN_QUEUE",
+      "notes": "Executive subject escalation over the underlying ethics issue."
+    }
+  ]
+}

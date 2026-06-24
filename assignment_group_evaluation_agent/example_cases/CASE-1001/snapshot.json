@@ -1,0 +1,28 @@
+{
+  "case_id": "CASE-1001",
+  "intake_date": "2026-05-28",
+  "intake_channel": "Ethics Hotline (anonymous)",
+  "case_summary": "Reporter alleges a team lead repeatedly made comments about a subordinate's age and national origin, and passed her over for a project citing she was 'not a culture fit.' Reporter states the behavior has continued for ~3 months.",
+  "involved_parties": [
+    {
+      "role": "Subject",
+      "name": "Marcus Field",
+      "title": "Team Lead, Customer Success",
+      "address": "418 Birchwood Ln, Apt 3, Dayton, OH 45402"
+    },
+    {
+      "role": "Affected Party",
+      "name": "Priya Raman",
+      "title": "Customer Success Associate",
+      "address": "72 Halsted Ct, Dayton, OH 45409"
+    },
+    {
+      "role": "Reporter",
+      "name": "Anonymous",
+      "title": "Unknown",
+      "address": "Withheld"
+    }
+  ],
+  "intake_statement": "I've watched Marcus make 'jokes' about Priya being 'too old to keep up' and ask where she's 'really from' in front of the team. Last week he gave the regional rollout to someone junior and told her she wasn't a culture fit. People are uncomfortable but afraid to say anything because he controls scheduling.",
+  "attachments": ["notes/note-1001-01.txt", "notes/note-1001-02.txt"]
+}

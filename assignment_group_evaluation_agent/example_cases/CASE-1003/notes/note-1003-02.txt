@@ -1,0 +1,10 @@
+CASE-1003 — Evidence Handling Note
+Date: 2026-05-31
+Author: L. Mbeki (Intake)
+
+Preserved: invoice export (Q4-Q1), vendor registration record, badge/system
+access logs showing off-hours approval timestamps. Recommend chain-of-custody
+on financial records before any interview.
+
+Subject has no prior conduct history. Dollar value (~$84K) and falsification
+element suggest elevated handling.

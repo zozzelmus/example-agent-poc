@@ -1,0 +1,28 @@
+{
+  "case_id": "CASE-1005",
+  "intake_date": "2026-06-03",
+  "intake_channel": "Board-confidential referral",
+  "case_summary": "A senior executive (SVP) is alleged to have pressured a direct report to approve a personal expense reimbursement and to have implied her promotion depended on it. Matter carries reputational/board sensitivity. Underlying facets include possible expense impropriety and a quid-pro-quo dynamic.",
+  "involved_parties": [
+    {
+      "role": "Subject",
+      "name": "Howard Lindqvist",
+      "title": "SVP, Global Operations",
+      "address": "9 Pinehurst Terrace, Greenwich, CT 06830"
+    },
+    {
+      "role": "Affected Party",
+      "name": "Renee Okonkwo",
+      "title": "Director, Operations Finance",
+      "address": "315 Maple Hollow Rd, Stamford, CT 06902"
+    },
+    {
+      "role": "Reporter",
+      "name": "Confidential (Board liaison)",
+      "title": "Withheld",
+      "address": "Withheld"
+    }
+  ],
+  "intake_statement": "I was told by someone close to the situation that Howard asked Renee to push through a personal expense and hinted her promotion was tied to it. Given his seniority and the board's visibility on this, it needs to be handled carefully and at the right level.",
+  "attachments": ["notes/note-1005-01.txt"]
+}
